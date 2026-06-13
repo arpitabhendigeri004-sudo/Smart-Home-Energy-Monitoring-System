@@ -1,4 +1,4 @@
-<img width="960" height="540" alt="SS9" src="https://github.com/user-attachments/assets/07b64462-4cb8-4307-9fe3-c503e1d2c525" /><img width="960" height="540" alt="SS8" src="https://github.com/user-attachments/assets/5ec277d1-e026-48ec-aa33-fd864c9df4e2" /><img width="960" height="540" alt="SS10" src="https://github.com/user-attachments/assets/e85eead8-7d6b-4354-82bf-e0b8c2f27adb" /># ⚡ Smart Home Energy Monitoring System
+# ⚡ Smart Home Energy Monitoring System
 
 ## Overview
 
